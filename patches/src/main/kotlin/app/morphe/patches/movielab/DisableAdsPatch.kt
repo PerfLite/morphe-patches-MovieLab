@@ -46,8 +46,8 @@ private val TARGET_ARCHITECTURES = listOf(
 
 @Suppress("unused")
 val disableAdsPatch = patch(
-    name = "Disable ads",
-    description = "Removes native banner ads, preroll video ads, pause banners, and ad configuration endpoints.",
+    name = "Отключение рекламы",
+    description = "Удаление видео-прероллов VAST/VMAP, баннеров на паузе, нативных рекламных блоков и рекламных эндпоинтов.",
     default = true,
 ) {
     compatibleWith(MOVIELAB_COMPATIBILITY)

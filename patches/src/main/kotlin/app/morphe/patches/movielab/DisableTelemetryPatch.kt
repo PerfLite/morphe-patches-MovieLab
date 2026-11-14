@@ -75,8 +75,8 @@ private object OneSignalUserFingerprint : Fingerprint(
 
 @Suppress("unused")
 val disableTelemetryPatch = patch(
-    name = "Disable telemetry",
-    description = "Disables Firebase Analytics, Crashlytics, and OneSignal session tracking.",
+    name = "Отключение телеметрии",
+    description = "Нейтрализация аналитики и отслеживания Firebase Analytics, Crashlytics и OneSignal.",
     default = true,
 ) {
     compatibleWith(MOVIELAB_COMPATIBILITY)

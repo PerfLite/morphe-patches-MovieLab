@@ -16,8 +16,8 @@ private fun renameScopedName(original: String, replacement: String, name: String
 
 @Suppress("unused")
 val separateAppPatch = resourcePatch(
-    name = "Install as a separate app",
-    description = "Installs the patched app beside the original one under its own package name and app name, so the original keeps updating on its own.",
+    name = "Установка отдельным приложением (клон)",
+    description = "Устанавливает пропатченное приложение рядом с оригиналом под своим именем пакета и названием.",
     default = false,
 ) {
     compatibleWith(MOVIELAB_COMPATIBILITY)
@@ -25,16 +25,16 @@ val separateAppPatch = resourcePatch(
     val packageNameOption = stringOption(
         key = "packageName",
         default = "com.movielab.mobile.morphe",
-        title = "Package name",
-        description = "Package name of the separate install. Must be unique among the installed copies.",
+        title = "Имя пакета",
+        description = "Имя пакета для клона. Должно быть уникальным среди установленных копий.",
         required = true,
     ) { it == null || it.matches(Regex("^[a-z]\\w*(\\.[a-z]\\w*)+$")) }
 
     val appNameOption = stringOption(
         key = "appName",
         default = "MovieLab Morphe",
-        title = "App name",
-        description = "Name to tell the separate install apart from the original one.",
+        title = "Название приложения",
+        description = "Название для клона приложения, чтобы отличать его от оригинала.",
         required = true,
     )
 

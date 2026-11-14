@@ -15,7 +15,7 @@ val MOVIELAB_COMPATIBILITY = Compatibility(
             version = "2.0.22-movielab-mobile",
             versionCode = 1,
             minSdk = 24,
-            description = "MovieLab Mobile",
+            description = "MovieLab для Android",
         ),
     ),
 )
