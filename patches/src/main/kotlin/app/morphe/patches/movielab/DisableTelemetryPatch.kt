@@ -114,8 +114,9 @@ val disableTelemetryPatch = patch(
             OneSignalUserFingerprint,
         ).forEach { fingerprint ->
             fingerprint.matchOrNull()?.method?.apply {
+                val resultType = parameterTypes.lastOrNull()?.toString() ?: return@apply
                 replaceInstruction(0, "const/4 v0, 0x0")
-                addInstruction(1, "invoke-interface {p2, v0}, Lio/flutter/plugin/common/MethodChannel\$Result;->success(Ljava/lang/Object;)V")
+                addInstruction(1, "invoke-interface {p2, v0}, $resultType->success(Ljava/lang/Object;)V")
                 addInstruction(2, "return-void")
             }
         }
