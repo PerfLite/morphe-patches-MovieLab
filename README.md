@@ -41,6 +41,7 @@ Morphe patches for MovieLab Android app — ad-free viewing, disabled telemetry,
 
 - **Disable Ads**: Removes VAST/VMAP video prerolls, pause banners, native catalog banner ads, and ad inventory configuration endpoints.
 - **Disable Telemetry**: Blocks Firebase Analytics, Firebase Crashlytics, and OneSignal background user/session tracking.
+- **Install as Separate App (Clone)**: Optional patch to change package name and app title so MovieLab can be installed alongside the original official application.
 - **Instant Playback**: Video playback starts without ad delays or timeouts.
 
 ### Supported Apps
@@ -79,6 +80,7 @@ GNU General Public License v3.0 — see [LICENSE](LICENSE).
 
 - **Вырезание рекламы**: Отключение видео-прероллов VAST/VMAP перед просмотром, баннеров на паузе, нативных рекламных блоков в каталоге и рекламных эндпоинтов.
 - **Отключение телеметрии**: Полная нейтрализация Firebase Analytics, Firebase Crashlytics и фонового трекинга сессий OneSignal.
+- **Установка отдельным приложением (Клон)**: Возможность изменить имя пакета и название приложения для параллельной установки рядом с оригиналом.
 - **Быстрый запуск**: Мгновенное начало воспроизведения видео без ожидания рекламы.
 
 ### Поддерживаемые версии
