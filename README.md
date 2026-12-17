@@ -21,7 +21,7 @@
 
 | Файл | Описание | Ссылка |
 |---|---|---|
-| `patches-1.0.0.mpp` | Пакет патчей Morphe | [Скачать](https://github.com/PerfLite/morphe-patches-MovieLab/releases/latest/download/patches-1.0.0.mpp) |
+| `patches-1.1.0.mpp` | Пакет патчей Morphe | [Скачать](https://github.com/PerfLite/morphe-patches-MovieLab/releases/latest/download/patches-1.1.0.mpp) |
 
 > Предыдущие версии и список изменений: [Релизы](https://github.com/PerfLite/morphe-patches-MovieLab/releases)
 
@@ -33,12 +33,14 @@
 
 - **Вырезание рекламы**: Отключение видео-прероллов VAST/VMAP перед просмотром, баннеров на паузе, нативных рекламных блоков в каталоге и рекламных эндпоинтов.
 - **Отключение телеметрии**: Полная нейтрализация Firebase Analytics, Firebase Crashlytics и фонового трекинга сессий OneSignal.
+- **Отключение автообновления**: Отключение проверки обновлений приложения.
 - **Установка отдельным приложением (Клон)**: Возможность изменить имя пакета и название приложения для параллельной установки рядом с оригиналом.
 - **Быстрый запуск**: Мгновенное начало воспроизведения видео без ожидания рекламы.
 
 ### Поддерживаемые версии
 
 - **MovieLab** `2.0.22-movielab-mobile` (versionCode `1`, пакет `com.movielab.mobile`).
+- **MovieLab TV** `2.0.15-movielab-tv` (versionCode `1`, пакет `com.movielab.tv`).
 
 ### Установка
 
@@ -51,10 +53,10 @@ https://github.com/PerfLite/morphe-patches-MovieLab
 ### Сборка
 
 ```bash
-./gradlew build
+./gradlew buildAndroid
 ```
 
-Скомпилированный пакет патчей находится по пути `patches/build/libs/patches-1.0.0.mpp`.
+Скомпилированный пакет патчей находится по пути `patches/build/libs/patches-1.1.0.mpp`.
 
 ### Лицензия
 
