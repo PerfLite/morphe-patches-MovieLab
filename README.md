@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="MovieLab Patches" width="100%">
@@ -62,4 +64,4 @@ https://github.com/PerfLite/morphe-patches-MovieLab
 
 GNU General Public License v3.0 — см. [LICENSE](LICENSE).
 
-<p align="right"><a href="#">↑ Наверх</a></p>
+<p align="right"><a href="#readme-top">↑ Наверх</a></p>
