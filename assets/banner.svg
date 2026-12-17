@@ -1,5 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
   <defs>
+    <style>
+      .snow { fill: #ffffff; }
+      .wire { stroke: #3a424a; }
+      .title { fill: #ffffff; }
+      .subtitle { fill: #9fb3c8; }
+      .author { fill: #6b7d8f; }
+
+      @media (prefers-color-scheme: light) {
+        .snow { fill: #94a3b8; }
+        .wire { stroke: #9ca3af; }
+        .title { fill: #1f2328; }
+        .subtitle { fill: #59636e; }
+        .author { fill: #6e7781; }
+      }
+    </style>
     <clipPath id="cardClip">
       <rect width="1200" height="260" rx="16"/>
     </clipPath>
@@ -22,11 +37,8 @@
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
-    <rect width="1200" height="260" fill="#1e2327"/>
-
     <!-- Falling snow (subtle, layered speeds & sizes) -->
-    <g fill="#ffffff">
+    <g class="snow">
       <circle cx="80" cy="-10" r="2.2" opacity="0.55">
         <animate attributeName="cy" from="-10" to="275" dur="7.5s" repeatCount="indefinite"/>
         <animate attributeName="cx" values="80;92;80" dur="4s" repeatCount="indefinite"/>
@@ -77,11 +89,10 @@
 
     <!-- Garland wire along the top -->
     <path d="M 0 6 Q 105 26 210 8 Q 310 28 410 8 Q 510 28 610 8 Q 710 28 810 8 Q 910 28 1010 8 Q 1105 26 1200 8"
-          fill="none" stroke="#3a424a" stroke-width="2"/>
+          fill="none" class="wire" stroke-width="2"/>
 
     <!-- Twinkling garland bulbs -->
     <g>
-      <!-- Bulb 1: Red -->
       <circle cx="65" cy="18" r="14" fill="url(#glowRed)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
@@ -89,7 +100,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="0s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 2: Gold -->
       <circle cx="160" cy="16" r="14" fill="url(#glowGold)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
       </circle>
@@ -97,7 +107,6 @@
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 3: Green -->
       <circle cx="260" cy="18" r="14" fill="url(#glowGreen)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
       </circle>
@@ -105,7 +114,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 4: Blue -->
       <circle cx="360" cy="17" r="14" fill="url(#glowBlue)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="1.2s" repeatCount="indefinite"/>
       </circle>
@@ -113,7 +121,6 @@
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.2s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 5: Red -->
       <circle cx="460" cy="18" r="14" fill="url(#glowRed)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
       </circle>
@@ -121,7 +128,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 6: Gold -->
       <circle cx="560" cy="17" r="14" fill="url(#glowGold)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
       </circle>
@@ -129,7 +135,6 @@
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 7: Green -->
       <circle cx="660" cy="18" r="14" fill="url(#glowGreen)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="1.0s" repeatCount="indefinite"/>
       </circle>
@@ -137,7 +142,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="1.0s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 8: Blue -->
       <circle cx="760" cy="17" r="14" fill="url(#glowBlue)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
       </circle>
@@ -145,7 +149,6 @@
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 9: Red -->
       <circle cx="860" cy="18" r="14" fill="url(#glowRed)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.3s" repeatCount="indefinite"/>
       </circle>
@@ -153,7 +156,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="0.3s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 10: Gold -->
       <circle cx="960" cy="17" r="14" fill="url(#glowGold)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
       </circle>
@@ -161,7 +163,6 @@
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 11: Green -->
       <circle cx="1060" cy="18" r="14" fill="url(#glowGreen)">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
       </circle>
@@ -169,7 +170,6 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Bulb 12: Blue -->
       <circle cx="1150" cy="16" r="14" fill="url(#glowBlue)">
         <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="1.5s" repeatCount="indefinite"/>
       </circle>
@@ -179,8 +179,8 @@
     </g>
 
     <!-- Text -->
-    <text x="600" y="130" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="600" fill="#ffffff">MovieLab Patches</text>
-    <text x="600" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#9fb3c8">Без рекламы и телеметрии · Клон приложения · TV</text>
-    <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#6b7d8f">PerfLite</text>
+    <text x="600" y="130" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="600" class="title">MovieLab Patches</text>
+    <text x="600" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" class="subtitle">Без рекламы и телеметрии · Клон приложения · TV</text>
+    <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" class="author">PerfLite</text>
   </g>
 </svg>
