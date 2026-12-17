@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="MovieLab Patches" width="100%">
+<img src="assets/banner.svg?v=2" alt="MovieLab Patches" width="100%">
 
 <p>
   <img src="https://img.shields.io/github/v/release/PerfLite/morphe-patches-MovieLab?style=flat-square" alt="release">
